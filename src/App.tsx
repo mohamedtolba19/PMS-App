@@ -12,11 +12,13 @@ import VerifyAccount from './Modules/Authentication/Components/VerifyAccount/Ver
 import ForgetPass from './Modules/Authentication/Components/ForegetPass/ForgetPass'
 import ResetPass from './Modules/Authentication/Components/ResetPass/ResetPass'
 import MasterLayout from './Modules/SharedComponents/Components/MasterLayout/MasterLayout'
-import DashBoard from './Modules/DashBoard/Components/Dahboard/DashBoard'
-import ProjectList from './Modules/Authentication/Components/Projects/Components/ProjectList/ProjectList'
-import ProjectData from './Modules/Authentication/Components/Projects/Components/ProjectData/ProjectData'
 import TaskList from './Modules/Task/Components/TaskList/TaskList'
 import TaskData from './Modules/Task/Components/TaskData/TaskData'
+import Dashboard from './Modules/Dashboard/Components/Dashboard/Dashboard'
+import ProjectList from './Modules/Projects/Components/ProjectList/ProjectList'
+import ProjectData from './Modules/Projects/Components/ProjectData/ProjectData'
+
+
 
 function App() {
 
@@ -39,7 +41,7 @@ function App() {
   element:<MasterLayout/>,
   errorElement:<NotFound/>,
   children:[
-    {index:true , element:<DashBoard/>} ,
+    {index:true , element : <Dashboard/>},
     {path:"project-list" , element:<ProjectList/>} ,
     {path:"project-data" , element:<ProjectData/>} ,
     {path:"task-list" , element:<TaskList/>} ,
